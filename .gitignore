@@ -1,0 +1,15 @@
+# Private: admin password, visitor/lead database, uploads
+data/
+*.db
+*.db-shm
+*.db-wal
+admin-password.txt
+.env
+.env.*
+
+# Local only
+_backups/
+.claude/settings.local.json
+node_modules/
+.DS_Store
+Thumbs.db
